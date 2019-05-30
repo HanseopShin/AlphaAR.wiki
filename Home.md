@@ -1,5 +1,4 @@
 # ARpopUP
--Vocabulary Learning App using AR-
 
 ***
 
