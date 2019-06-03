@@ -1,7 +1,7 @@
 # ARpopUP
 
 ***
-
+## Introduction
 This Application “ARpopUP” is for helping children to study English alphabet.
 kids can learn vocabulary easily and interestingly with this Application. 
 
