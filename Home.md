@@ -34,7 +34,7 @@ The tablet to download the [attached alphabet card](https://github.com/HanseopSh
 ***
 ## HOW TO INSTALL
 <pre>
-Installation environment
+<b>Installation environment</b>
 This project was developed in Unity 2018.02.18f1 and Android Studio 3.2.1 environment.
 This project is targeted at the Android Oreo version.
 </pre>
