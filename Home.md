@@ -5,13 +5,35 @@
 This Application “ARpopUP” is for helping children to study English alphabet.
 kids can learn vocabulary easily and interestingly with this Application. 
 
+In short, it is an application that lets infants and toddlers show a corresponding 3D object via tablet when they complete a word with a word card.<br>
+This application can create interest in infants and children by combining unique visual and auditory effects instead of boring word learning.
+
+
+There are only two things to prepare.<br>
+The tablet to download the [attached alphabet card](https://github.com/HanseopShin/AlphaAR/blob/master/Alphabet%20Card.zip) and the [attached application](https://github.com/HanseopShin/AlphaAR/blob/master/ARpopUP.apk).
 ***
 <a href="https://ibb.co/Qptr4YK"><img src="https://i.ibb.co/6rLgkDW/image.jpg" alt="image" border="0"></a>
 
 ***
-HOW TO USE :
-1. Download ARpopUP.apk file and install on android device.
-2. Download alphabet card images and print it.
-3. Enjoy ARpopUP!
 
-Download LinK :
+## DEMO VIDEO
+### Learning Mode
+[![Video Label](http://img.youtube.com/vi/9JyBH3-Lgr0/0.jpg)](https://www.youtube.com/watch?v=9JyBH3-Lgr0)
+<br> 
+#### If you want to watch this video, click this image!
+### Test Mode
+[![Video Label](http://img.youtube.com/vi/bHzUa5tJqPU/0.jpg)](https://www.youtube.com/watch?v=bHzUa5tJqPU)
+<br>
+#### If you want to watch this video, click this image!
+
+***
+## HOW TO INSTALL
+1. Download [ARpopUP.apk](https://github.com/HanseopShin/AlphaAR/blob/master/ARpopUP.apk) from our git hub
+<img src="https://user-images.githubusercontent.com/37682858/58778087-1fa2c000-860c-11e9-9efd-dae5b93c9304.png">
+<br>
+<br>
+
+2. Download [alphabet card](https://github.com/HanseopShin/AlphaAR/blob/master/Alphabet%20Card.zip) images and print it.
+<img src="https://user-images.githubusercontent.com/37682858/58778251-ce470080-860c-11e9-8b3c-486a740a3e93.png">
+
+3. Enjoy ARpopUP!
