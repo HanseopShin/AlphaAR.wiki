@@ -1,6 +1,5 @@
 # ARpopUP
 
-***
 ## Introduction
 This Application “ARpopUP” is for helping children to study English alphabet.
 kids can learn vocabulary easily and interestingly with this Application. 
@@ -28,6 +27,13 @@ The tablet to download the [attached alphabet card](https://github.com/HanseopSh
 
 ***
 ## HOW TO INSTALL
+### Installation environment
+<pre>
+This project was developed in Unity 2018.02.18f1 and Android Studio 3.2.1 environment.
+This project is targeted at the Android Oreo version.
+</pre>
+<br>
+
 1. Download [ARpopUP.apk](https://github.com/HanseopShin/AlphaAR/blob/master/ARpopUP.apk) from our git hub
 <img src="https://user-images.githubusercontent.com/37682858/58778087-1fa2c000-860c-11e9-9efd-dae5b93c9304.png">
 <br>
