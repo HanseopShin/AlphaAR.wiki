@@ -43,6 +43,9 @@ This project is targeted at the Android Oreo version.
 1. Download [ARpopUP.apk](https://github.com/HanseopShin/AlphaAR/blob/master/ARpopUP.apk) from our git hub
 <img src="https://user-images.githubusercontent.com/37682858/58778087-1fa2c000-860c-11e9-9efd-dae5b93c9304.png">
 <br>
+
+2. 
+<img src="https://user-images.githubusercontent.com/37682858/59275307-04cced00-8c97-11e9-86fb-56518f73ea1a.jpg">
 <br>
 
 2. Download [alphabet card](https://github.com/HanseopShin/AlphaAR/blob/master/Alphabet%20Card.zip) images and print it.
