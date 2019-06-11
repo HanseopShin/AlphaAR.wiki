@@ -64,7 +64,7 @@ This project is targeted at the Android Oreo version.
 <img src="https://user-images.githubusercontent.com/37682858/59276013-6e99c680-8c98-11e9-9b68-2df3dbd5df61.png">
 <br><br>
 
-### 7. Allow the privileges required to run the application.
+### 7. Allow the permissions required to run the application.
 <img src="https://user-images.githubusercontent.com/37682858/59275302-04345680-8c97-11e9-9960-fa6c690583ff.jpg">
 <img src="https://user-images.githubusercontent.com/37682858/59275300-04345680-8c97-11e9-9d73-7ac67e132606.jpg">
 <br><br>
