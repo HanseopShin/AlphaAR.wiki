@@ -42,13 +42,39 @@ This project is targeted at the Android Oreo version.
 
 1. Download [ARpopUP.apk](https://github.com/HanseopShin/AlphaAR/blob/master/ARpopUP.apk) from our git hub
 <img src="https://user-images.githubusercontent.com/37682858/58778087-1fa2c000-860c-11e9-9efd-dae5b93c9304.png">
-<br>
+<br><br>
 
-2. 
+2. Insert the downloaded APK file into your mobile device.
 <img src="https://user-images.githubusercontent.com/37682858/59275307-04cced00-8c97-11e9-86fb-56518f73ea1a.jpg">
-<br>
+<br><br>
 
-2. Download [alphabet card](https://github.com/HanseopShin/AlphaAR/blob/master/Alphabet%20Card.zip) images and print it.
+3.Click the APK installation file and click install button.
+<img src="https://user-images.githubusercontent.com/37682858/59275306-04cced00-8c97-11e9-870b-b90309b3cbf8.jpg">
+<br><br>
+
+4. Now installing.
+<img src="https://user-images.githubusercontent.com/37682858/59275303-04345680-8c97-11e9-8945-dbd7f2b0b920.jpg">
+<br><br>
+
+5. Installation is complete.
+<img src="https://user-images.githubusercontent.com/37682858/59275305-04cced00-8c97-11e9-9fb0-159853b4e8a8.jpg">
+<br><br>
+
+6. Click Installed Applications.
+<img src="https://user-images.githubusercontent.com/37682858/59276013-6e99c680-8c98-11e9-9b68-2df3dbd5df61.png">
+<br><br>
+
+7. Allow the privileges required to run the application.
+<img src="https://user-images.githubusercontent.com/37682858/59275302-04345680-8c97-11e9-9960-fa6c690583ff.jpg">
+<img src="https://user-images.githubusercontent.com/37682858/59275300-04345680-8c97-11e9-9d73-7ac67e132606.jpg">
+<br><br>
+
+8. The screen on which the application was run.
+<img src="https://user-images.githubusercontent.com/37682858/59275299-039bc000-8c97-11e9-85e0-8df0700c4d07.jpg">
+<br><br>
+
+9. Download [alphabet card](https://github.com/HanseopShin/AlphaAR/blob/master/Alphabet%20Card.zip) images and print it.
 <img src="https://user-images.githubusercontent.com/37682858/58778251-ce470080-860c-11e9-8b3c-486a740a3e93.png">
+<br><br>
 
-3. Enjoy ARpopUP!
+10. Enjoy ARpopUP!
